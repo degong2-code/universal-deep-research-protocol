@@ -69,6 +69,8 @@
 
 - [Dogfooding 03](../research/2026-12-16-dogfooding-03.md): native 저장소 검색 5질의×8결과(39 고유 이름), 기능 분해/name·description/README·별점 필드 전환. UniversalInvoiceMail(별2, 기존 후보와 계보 중복 가능), InvoiceFlowAI(외부 LLM 경로 주의), 이메일·문서 필드 추출 비교 연구 실제 구현/테스트·결과 파일·라이선스 부분 감사. git-search-dorker 실제 builder의 primary/strict/broad 확인. 기존 R4 회수 실패 및 선택적 진단 한계 기록. 로컬 19개 원본 메타데이터와 P6 oracle 41/41·탐욕2/2 재확인. 새 Alpha·독립 실험 없음. P2 Cmp/D4 기존 입력 유지.
 
+- [Dogfooding 04](../research/2026-12-16-dogfooding-04.md): SAFE/2026 search failure 진단/HALT 실제 HTML 및 HALT claim coverage 코드·라이선스 부분 조회. Campbell 원문 open은 reCAPTCHA로 실패(검색 발췌만). P2 UniversalInvoiceMail의 실제 수신 중복·수동 import·deu+eng OCR·CSV 안전 게시 코드 감사로 완제품 후보→부분 참고 결정. 정보가치 및 보완 조회 반례 JS 산술 실행. 탐색/집중 감사/종합/종료 전환을 내부 설계에 사례로 추가. 외부 실행/독립 비교/새 Alpha 없음. P2 Cmp/D4 기존 입력 유지.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
