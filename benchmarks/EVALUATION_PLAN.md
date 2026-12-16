@@ -1,6 +1,6 @@
 # EVALUATION_PLAN — 효과를 먼저 측정하는 개발
 
-상태: 초기 pilot 설계 및 후속 보조안. 현재 공개 개발용 제출 19응답 평가, 독립 trace/환경·최종 holdout 미검증. 과거 준비 상태는 역사 기록. 출시 수치는 최종 평가 전에 확정한다.
+상태: 초기 pilot 설계 및 후속 보조안. 현재 공개 개발용 제출 21응답 평가, 독립 trace/환경·최종 holdout 미검증. 과거 준비 상태는 역사 기록. 출시 수치는 최종 평가 전에 확정한다.
 
 ## 1. 평가 질문
 
@@ -80,3 +80,8 @@ Run ID, task/version, protocol/hash, arm, model/settings, date/region, tools ava
 ## 11. 안정성 및 전략 선택
 
 [안정성 평가 보조안](ROBUST_EVALUATION.md), [연구 근거](../research/2026-12-16-strategy-robustness.md), [내부 설계 후보](../protocol/STRATEGY_SELECTION_DESIGN.md). 기존 pilot 기준 및 출시 게이트 유지. 평균·하위 성과·중대 오류·복구·비용을 구분, 동일 조건 paired 반복 및 후보 동결 뒤 holdout. 복잡성 비교 P2 Cmp/D4 우선. 새 Alpha 없음.
+
+
+## 12. 실제 제품 사용성 검증
+
+[자연스러운 목표 + 고정 방법론 파일 평가](NATURAL_USE_EVALUATION.md). 사용자 확인에 따라 목표별 프롬프트 설계 부담을 사용자에게 전가하지 않는 것이 핵심. 다음 신규 과제는 실제 파일 첨부 및 자연스러운 목표 입력 형태를 우선한다. 기존 통제 비교는 별도 유지. Cmp도 재사용 가능한 고정 방법론이면 공정한 비교 후보. 실행 전 별도 계획 동결 필요, 새로운 결과 없음.
