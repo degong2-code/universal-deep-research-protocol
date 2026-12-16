@@ -21,3 +21,7 @@
 ## P5 비개발 분야 근거 통합
 
 [P5-A](prompts/P5-A.txt) · [P5-B](prompts/P5-B.txt) · [P5-D](prompts/P5-D.txt). 동일 조건으로 독립 세션 실행. 평가자만 P5-reference.md를 읽는다. 세 과제 모두 공개 개발용이며 최종 holdout 아님. 실행 0회.
+
+## P1 TFT 전투 계산 엔진 (회귀 과제)
+
+[P1-A](prompts/P1-A.txt) · [P1-B](prompts/P1-B.txt) · [P1-D](prompts/P1-D.txt). 이미 설계에 활용한 연구이므로 holdout 불가. P1/P2/P3/P5 총 12개 동결 입력 준비. 사용자의 초기 부담을 줄이기 위해 **P2 A/B/D 각 1회부터** 확보한다. 전 과제 동시 실행 필요 없음.
