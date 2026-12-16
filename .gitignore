@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+private/
+research/private/
+benchmarks/private/
+__pycache__/
+.cache/
