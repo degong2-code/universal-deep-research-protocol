@@ -85,6 +85,8 @@
 
 - [P7-N 자연 사용 비교 결과](../benchmarks/pilot/P7-N-FIRST-RUN.md): 사용자 제출 A/B/D4 3개 전문 및 해시 감사. 동결 보고서 F 양군 포함 3군 모두9/9, V A0/B0/D4 6/9( B R1 경계 사례 별도), 판단 A8/B8/D4 9/10. A 자발적 핵심 문제 정의, B 국내 공개 수집기·상용 서비스 탐색 폭, D4 FreshRSS 1.31.0 GUID/해시/unread 실제 코드, changedetection.io 0.71.3 이력 API·SSRF 패치 경계, Huginn 제한 비교, Ever Jobs 실패 계약 확인. 평가자 별도 원문 재조회, 실행자 점수 소급 가산 없음. D4 출력 공백 분리 B 대비 -28.52%, A 대비 +35.29%, 실제 비용/trace/환경 NA. 24응답(21최초+3후속)/7과제, 보편적 우위 미입증. Alpha.1~4/Cmp 및 G0~G11 동결, 신규 후보 없음. P7 재제출 불필요. 고정 경량 파일 비교/반복·다모델 등 후속 계획은 별도 사전 동결.
 
+- [Dogfooding 07](../research/2026-12-16-dogfooding-07.md): P7-N 원본3/3 메타데이터 재검산, 핵심 웹 원문 3건 이번 실제 직접 재조회, FeedLantern tree→핵심 detection/extraction/test 파일 및 MIT, KAUWebCrawler 실제 parser/client와 권리 미확인 경계 확인. 평가자 추가 감사로 기존 점수 불변. [P7-N-Cmp 보충 계획](../benchmarks/pilot/P7-N-Cmp-PLAN.md) 및 [고정 경량 첨부 파일](../protocol/candidates/UDRP-Cmp.md) 동결. 기존 P2 Cmp 416자 원문만 추출, 새 Alpha 없음. 기존 A/B/D4 재실행 없이 Cmp 1응답만 추가 요청. 24응답/7과제 유지, 독립 검증 및 출시 미완료.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
@@ -94,7 +96,7 @@
 
 ## 다음 작업
 
-1. #3 EVAL-02/BASE-01: P2 최초 응답의 모델/환경/독립성 기록 보완(확인 가능한 범위). P6/P5 D2-D3 및 P1 B/D3/D4 두 회차 평가 완료. P4 B/D4 최초 전이 비교 완료. P2 Cmp/D4 압축 지시 대조 완료. P7-N 자연 목표 + 고정 파일 첨부 방식 A/B/D4 3개 첫 응답 평가 완료. 후속 고정 Cmp 파일 비교 또는 반복·다모델 검증 필요성 판단 및 사전 동결, 이후 동일 총예산 통제·외부 공개 대조군·반복/다모델·새로운 holdout 검증. Alpha.1~4 동결 유지. 결과를 보고 개선 후보의 효과/부작용 분석. 첫 결과로 우월성 확정 금지.
+1. #3 EVAL-02/BASE-01: P2 최초 응답의 모델/환경/독립성 기록 보완(확인 가능한 범위). P6/P5 D2-D3 및 P1 B/D3/D4 두 회차 평가 완료. P4 B/D4 최초 전이 비교 완료. P2 Cmp/D4 압축 지시 대조 완료. P7-N 자연 목표 + 고정 파일 첨부 방식 A/B/D4 3개 첫 응답 평가 완료. 고정 경량 Cmp 파일 보충 계획 사전 동결 완료, 동일 자연 목표로 Cmp 최초 응답 1개 확보/평가(기존 3군 재실행 없음), 이후 새 자연 과제 반복·다모델 검증과 동일 총예산 통제·외부 공개 대조군·반복/다모델·새로운 holdout 검증. Alpha.1~4 동결 유지. 결과를 보고 개선 후보의 효과/부작용 분석. 첫 결과로 우월성 확정 금지.
 2. #2 RES-02/03: Prior Scout, Tool Scout, RepoMind, search-first 등 직접 선행 Skill의 구체적 규칙·평가·실패 사례 추가 감사. native code/issue/fork 및 다국어/패키지 탐색 추가(이번 부분 실측 완료). H01~H07 후보 검증.
 3. #1 EVAL-01: 기존 scorer 및 비교군 검증, 공개 pilot의 실제 결과로 기준 조정(최종 holdout 전 동결).
 4. RES-01/02 병행. 동결된 alpha는 결과를 본 후 덮어쓰지 말고 새 버전으로 개선; 비교 실험을 통해 효과 없는 규칙을 제거. 별도 플랫폼 개발 금지.

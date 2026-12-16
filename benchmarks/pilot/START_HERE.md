@@ -4,6 +4,8 @@
 
 **P7-N 자연 사용 첫 비교 완료: [결과](P7-N-FIRST-RUN.md).** 기존 실행 안내(보존): [A](prompts/P7-N-A.txt) 그대로, [B](prompts/P7-N-B.txt) 그대로, D4는 A와 같은 메시지 + [Alpha.4 원본](../../protocol/candidates/UDRP-alpha.4.md)을 UDRP.md로 첨부. 각 별도 임시 채팅, 동일 모델/설정. 첫 답변 3개 제출 및 평가 완료, 재제출 불필요. 평가자용 [사전 계획](P7-N-PLAN.md) 및 reference는 실행 채팅에 전달하지 않는다. 기존 통제 입력과 후보 유지.
 
+**현재 다음 작업: P7-N-Cmp 보충 비교 1회.** 새 임시 채팅에서 [A 입력](prompts/P7-N-A.txt) 그대로 + [고정 경량 방법론 파일](../../protocol/candidates/UDRP-Cmp.md) 첨부. 첫 응답 1개만 제출. 기존 A/B/D4 재실행 금지. [사전 계획](P7-N-Cmp-PLAN.md)은 평가자용이며 실행 채팅에 전달하지 않는다.
+
 | 과제 | 실행 입력 |
 |---|---|
 | P6 합성 최적화 (D2/D3 첫 비교 완료) | [D2](prompts/P6-D2.txt) · [D3](prompts/P6-D3.txt) · 추가 대조 [A](prompts/P6-A.txt) · [B](prompts/P6-B.txt) |
