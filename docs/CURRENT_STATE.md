@@ -61,6 +61,8 @@
 
 - [P4 B/D4 비교](../benchmarks/pilot/P4-FIRST-RUN.md): 사용자 제출2개 전문/해시 감사. F B6/9 D4 3/9, V 양군0/9, 판단8/10 동률. B OpenFisca·Upstage·추가납입 특례/구체 실제 대조, D4 미공제금 전환 특례(평가자 2026-07-01 시행 공식 원문 재조회, 주장된 12-03 시행본 미확인), Beancount 실제 구조 및 소규모 MCP privacy/grounding. D4 출력 공백 수 +14.08%, 주요 실제 세무/원장 통합 코드 미검증. 누적19응답(16최초+3후속)/6과제. [P2 압축 지시 대조](../benchmarks/pilot/P2-COMPACT-COMPARISON-PLAN.md) 사전 동결: 짧은 내부 대조 Cmp vs 동결 D4, 동일 조건. 새 버전/승격 없음.
 
+- [전략 선택 및 안정성 조사](../research/2026-12-16-strategy-robustness.md): 프롬프트 민감성 및 평가 편향(상반된 연구), PromptEval, Adaptive-RAG 및 복잡성 반대 근거, GEPA 공식 문서/실제 후보 선택 코드·테스트 일부 조회. [3계층 내부 설계 후보](../protocol/STRATEGY_SELECTION_DESIGN.md)와 [안정성 평가 보조안](../benchmarks/ROBUST_EVALUATION.md). 합성 평균/하위 성과, 독립 Bernoulli 0실패 상한 및 최소 실행량 실제 JS 계산. 현재 19응답에 오류율 추정 적용하지 않음. 헌장/G0~G11/동결 입력·Alpha.1~4 불변. P2 Cmp/D4 응답 미확보, 추가 사용자 실험 입력 제작 없음.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.

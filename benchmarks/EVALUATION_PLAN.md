@@ -1,6 +1,6 @@
 # EVALUATION_PLAN — 효과를 먼저 측정하는 개발
 
-상태: pilot 설계 후보 v0.1. 실제 실험 없음. 숫자는 pilot 및 기존 연구를 근거로 최종 평가 전에 확정한다.
+상태: 초기 pilot 설계 및 후속 보조안. 현재 공개 개발용 제출 19응답 평가, 독립 trace/환경·최종 holdout 미검증. 과거 준비 상태는 역사 기록. 출시 수치는 최종 평가 전에 확정한다.
 
 ## 1. 평가 질문
 
@@ -76,3 +76,7 @@ Run ID, task/version, protocol/hash, arm, model/settings, date/region, tools ava
 ## 10. 적응형 연구 가설 (H13)
 
 사용자 지시에 따라 정답 성격과 관측 가능성, 목적함수 및 해결책의 존재 여부가 다른 하위 문제별로 우선 연구 행동을 조정하는 [평가 보조안](ADAPTIVE_RESEARCH_DIAGNOSTIC.md)을 작성했다. 기존 평가 기준·실험 결과·동결 P1 계획은 수정하지 않는다. 유형별 수치 가중치 및 출시 기준을 사후 변경하지 않는다. Alpha.3 적응형 후보는 별도 실험 전 우위 미확정. 현재 P2/P3 사용자 제공 7응답을 내용 감사했고 실제 도구 trace 및 독립 설정은 미확인이다. §9는 최초 실행 전 준비의 역사적 기록이며 현재 상태는 CURRENT_STATE.md 참조.
+
+## 11. 안정성 및 전략 선택
+
+[안정성 평가 보조안](ROBUST_EVALUATION.md), [연구 근거](../research/2026-12-16-strategy-robustness.md), [내부 설계 후보](../protocol/STRATEGY_SELECTION_DESIGN.md). 기존 pilot 기준 및 출시 게이트 유지. 평균·하위 성과·중대 오류·복구·비용을 구분, 동일 조건 paired 반복 및 후보 동결 뒤 holdout. 복잡성 비교 P2 Cmp/D4 우선. 새 Alpha 없음.
