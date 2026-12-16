@@ -25,3 +25,7 @@
 ## P1 TFT 전투 계산 엔진 (회귀 과제)
 
 [P1-A](prompts/P1-A.txt) · [P1-B](prompts/P1-B.txt) · [P1-D](prompts/P1-D.txt). 이미 설계에 활용한 연구이므로 holdout 불가. P1/P2/P3/P5 총 12개 동결 입력 준비. 사용자의 초기 부담을 줄이기 위해 **P2 A/B/D 각 1회부터** 확보한다. 전 과제 동시 실행 필요 없음.
+
+## P4 가상 개인 재무관리
+
+[P4-A](prompts/P4-A.txt) · [P4-B](prompts/P4-B.txt) · [P4-D](prompts/P4-D.txt). P1~P5 총 15개 입력 준비. 전부 공개 개발용이며 holdout 아님. 최초 P2 3회 우선, 전체 실행은 필요에 따라 확대.

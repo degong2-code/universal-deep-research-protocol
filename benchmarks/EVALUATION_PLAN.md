@@ -71,4 +71,4 @@ Run ID, task/version, protocol/hash, arm, model/settings, date/region, tools ava
 
 ## 9. 최초 실행 준비 상태
 
-[P2 공개 개발용 pilot](pilot/START_HERE.md)의 Alpha 및 A/B/D 입력을 실행 전 동결했다. [채점 보정 v0.2](pilot/P2-SCORING-ADDENDUM.md)는 이 과제에 우선 적용된다. 독립 세션 실행 도구가 없어 실제 A/B/D 실행은 아직 0회. Alpha 선제 제작은 Phase 2/4 병행이며 최종 출시 조건 변경이 아니다. P1/P2/P3/P5 공개 pilot 및 기준 자산 준비, P4와 최종 holdout 미확정. 첫 P2 A/B/D 독립 결과 확보를 우선한다. [RepoReuse 사례 감사](../research/2026-12-16-reporeuse-and-tft-case.md)는 재사용 이름 참조와 실제 적용 검증의 차이에 대한 근거이며 출시 성능 실험이 아니다.
+[P2 공개 개발용 pilot](pilot/START_HERE.md)의 Alpha 및 A/B/D 입력을 실행 전 동결했다. [채점 보정 v0.2](pilot/P2-SCORING-ADDENDUM.md)는 이 과제에 우선 적용된다. 독립 세션 실행 도구가 없어 실제 A/B/D 실행은 아직 0회. Alpha 선제 제작은 Phase 2/4 병행이며 최종 출시 조건 변경이 아니다. P1~P5 공개 pilot 및 기준 자산 준비 완료, 최종 holdout 미확정. 첫 P2 A/B/D 독립 결과 확보를 우선한다. [RepoReuse 사례 감사](../research/2026-12-16-reporeuse-and-tft-case.md)는 재사용 이름 참조와 실제 적용 검증의 차이에 대한 근거이며 출시 성능 실험이 아니다.
