@@ -71,6 +71,8 @@
 
 - [Dogfooding 04](../research/2026-12-16-dogfooding-04.md): SAFE/2026 search failure 진단/HALT 실제 HTML 및 HALT claim coverage 코드·라이선스 부분 조회. Campbell 원문 open은 reCAPTCHA로 실패(검색 발췌만). P2 UniversalInvoiceMail의 실제 수신 중복·수동 import·deu+eng OCR·CSV 안전 게시 코드 감사로 완제품 후보→부분 참고 결정. 정보가치 및 보완 조회 반례 JS 산술 실행. 탐색/집중 감사/종합/종료 전환을 내부 설계에 사례로 추가. 외부 실행/독립 비교/새 Alpha 없음. P2 Cmp/D4 기존 입력 유지.
 
+- [Dogfooding 05](../research/2026-12-16-dogfooding-05.md): Repo Scout composer/compat/test 실제 구현 재감사, Paperless 원본/아카이브 선택과 Docling+Core 실제 입출력·provenance/셀 offsets·권리 확인. P2 결합 설계 및 계약/수락 조건 도출(실제 통합 미실행). 다기능 자산/필수 제약·미확인/연결 비용 JS 합성 예시 전수 검산. P1 Riot FAQ 이번 실제 반환 본문에서 Set18 전환 발표 일정 확인, 기존 웹 감사의 당시 실행 증거 범위 명시, 오류 flag 조건부. 동일 P6 로컬 blob/해시와 Python 41/41·탐욕2/2 재실행 확인. Alpha.1~4/Cmp/출시 기준 유지. 신규 독립 응답 없음, P2 Cmp/D4 기존 비교가 다음 병목.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
