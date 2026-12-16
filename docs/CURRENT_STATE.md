@@ -40,6 +40,8 @@
 
 - 사용자 지시에 따른 [적응형 연구 설계](../research/2026-12-16-adaptive-research.md): 하위 문제별 규칙 복원/불확실 판단/계산 최적화/해결 체계 설계, 정답 존재와 접근 가능성 구분. NASA 표준 소개·Cochrane·NEOS·OR-Tools·최적화 평가 문헌 일부 조회, 합성 5개 조합 산술 검산. H13 추가. [Alpha.3 후보](../protocol/candidates/UDRP-alpha.3.md) 작성(Alpha.2 대비 연구 중심 조정 단락과 이름 검색 예외), [평가 보조안](../benchmarks/ADAPTIVE_RESEARCH_DIAGNOSTIC.md) 작성. 수치 가중치 고정 없음. Alpha.1/2 및 기존 모든 동결 입력/평가 유지. Alpha.3 독립 실행 0회; P1 기존 4군 계획 우선.
 
+- [P6 합성 최적화 과제](../benchmarks/pilot/P6-task.md) 및 [정확 기준](../benchmarks/pilot/P6-reference.md): 40점 4스탯, 12,341개 전수와 4,598개 지배성 축소 비교, 도구 내 동일 저장 스크립트 11/11 검산. 강건 목적 및 탐욕 반례 포함. 실제 게임/연구 성능 검증 아님. [적응형 비교 계획](../benchmarks/pilot/ADAPTIVE-ROUND1-PLAN.md) 동결, P6 A/B/D2/D3 및 P5 D2/D3 추가. P1 기존 4군 계획 유지. P5/P6 D2-D3 쌍 비교로 H13 진단, 독립 실행 아직 0회. Alpha.1~3 변경 없음.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
@@ -49,7 +51,7 @@
 
 ## 다음 작업
 
-1. #3 EVAL-02/BASE-01: P2 최초 응답의 모델/환경/독립성 기록 보완(확인 가능한 범위). P1 A/B/D1/D2 4군 동등 조건 실행 및 P5 비개발 전이 검증을 우선한다. Alpha.2 후보 동결 유지. Alpha.3는 별도 향후 동등 조건 비교 후보로 보존. 결과를 보고 개선 후보의 효과/부작용 분석. 첫 결과로 우월성 확정 금지.
+1. #3 EVAL-02/BASE-01: P2 최초 응답의 모델/환경/독립성 기록 보완(확인 가능한 범위). P1 기존 4군 실행은 그대로 유지. 적응형 변화 검증은 P6/P5 D2-D3 각각 한 쌍을 우선 확보할 수 있다. Alpha.1~3 동결 유지. 결과를 보고 개선 후보의 효과/부작용 분석. 첫 결과로 우월성 확정 금지.
 2. #2 RES-02/03: Prior Scout, Tool Scout, RepoMind, search-first 등 직접 선행 Skill의 구체적 규칙·평가·실패 사례 추가 감사. native code/issue/fork 및 다국어/패키지 탐색 추가(이번 부분 실측 완료). H01~H07 후보 검증.
 3. #1 EVAL-01: 기존 scorer 및 비교군 검증, 공개 pilot의 실제 결과로 기준 조정(최종 holdout 전 동결).
 4. RES-01/02 병행. 동결된 alpha는 결과를 본 후 덮어쓰지 말고 새 버전으로 개선; 비교 실험을 통해 효과 없는 규칙을 제거. 별도 플랫폼 개발 금지.

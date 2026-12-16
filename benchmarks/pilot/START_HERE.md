@@ -31,3 +31,7 @@
 [P4-A](prompts/P4-A.txt) · [P4-B](prompts/P4-B.txt) · [P4-D](prompts/P4-D.txt). P1~P5 총 15개 입력 준비. 전부 공개 개발용이며 holdout 아님. 최초 P2 3회 우선, 전체 실행은 필요에 따라 확대.
 
 P1 [D2](prompts/P1-D2.txt) 추가. P1 A/B/D1/D2 동일 조건 비교. 실행자는 평가자 기준 및 기존 TFT 연구를 읽지 않는다. P2/P3 누적 사용자 제공 답변 7개, 원본 도구 trace 미확인.
+
+## 적응형 연구 후보 검증 (H13)
+
+[P6-D2](prompts/P6-D2.txt) · [P6-D3](prompts/P6-D3.txt) (합성 최적화) 및 [P5-D2](prompts/P5-D2.txt) · [P5-D3](prompts/P5-D3.txt) (비개발 근거 통합). 우선 P6 쌍부터 실행 가능. 기존 P1 4군 동결 유지. 사용자에게 기준/정답 문서 전달 금지, 입력 파일만 사용. [평가자용 계획](ADAPTIVE-ROUND1-PLAN.md). 실제 P5/P6 응답 0회.
