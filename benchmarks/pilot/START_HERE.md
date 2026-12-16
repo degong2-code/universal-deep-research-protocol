@@ -1,13 +1,13 @@
 # 공개 개발용 pilot — 실행 안내 (2026-12-16)
 
-현재 P2 3개, P3 4개 사용자 응답 내용 감사 완료. 모델 설정과 실제 도구 trace 미확인. 새 과제 실행이 다음 병목이며 평가용 기준/정답/이전 답변은 실험 채팅에 제공하지 않는다.
+현재 P2 3개, P3 4개, P6 2개 사용자 응답 내용 감사 완료. 모델 설정과 실제 도구 trace 미확인. 새 과제 실행이 다음 병목이며 평가용 기준/정답/이전 답변은 실험 채팅에 제공하지 않는다.
 
-**현재 우선: P6 D2/D3 두 개만** 각각 별도의 프로젝트 밖 임시 채팅에서 동일 모델·추론·도구·입력 방식으로 실행한다. 원문 답변 전체 및 확인 가능한 환경 기록을 평가 채팅으로 전달. 실제 조회 로그가 없으면 NA.
+**현재 우선: P5 D2/D3 두 개만** 각각 별도의 프로젝트 밖 임시 채팅에서 동일 모델·추론·도구·입력 방식으로 실행한다. 원문 답변 전체 및 확인 가능한 환경 기록을 평가 채팅으로 전달. 실제 조회 로그가 없으면 NA.
 
 | 과제 | 실행 입력 |
 |---|---|
-| P6 합성 최적화 (우선) | [D2](prompts/P6-D2.txt) · [D3](prompts/P6-D3.txt) · 추가 대조 [A](prompts/P6-A.txt) · [B](prompts/P6-B.txt) |
-| P5 불확실 근거 통합 | [D2](prompts/P5-D2.txt) · [D3](prompts/P5-D3.txt) · [A](prompts/P5-A.txt) · [B](prompts/P5-B.txt) · [D1](prompts/P5-D.txt) |
+| P6 합성 최적화 (D2/D3 첫 비교 완료) | [D2](prompts/P6-D2.txt) · [D3](prompts/P6-D3.txt) · 추가 대조 [A](prompts/P6-A.txt) · [B](prompts/P6-B.txt) |
+| P5 불확실 근거 통합 (우선) | [D2](prompts/P5-D2.txt) · [D3](prompts/P5-D3.txt) · [A](prompts/P5-A.txt) · [B](prompts/P5-B.txt) · [D1](prompts/P5-D.txt) |
 | P1 TFT 회귀 | [A](prompts/P1-A.txt) · [B](prompts/P1-B.txt) · [D1](prompts/P1-D.txt) · [D2](prompts/P1-D2.txt) |
 | P4 가상 재무관리 | [A](prompts/P4-A.txt) · [B](prompts/P4-B.txt) · [D1](prompts/P4-D.txt) |
 | P2 문서 자동화 (첫 비교 완료) | [A](prompts/P2-A.txt) · [B](prompts/P2-B.txt) · [D1](prompts/P2-D.txt) |
