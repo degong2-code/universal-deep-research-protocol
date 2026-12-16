@@ -72,3 +72,7 @@ Run ID, task/version, protocol/hash, arm, model/settings, date/region, tools ava
 ## 9. 최초 실행 준비 상태
 
 [P2 공개 개발용 pilot](pilot/START_HERE.md)의 Alpha 및 A/B/D 입력을 실행 전 동결했다. [채점 보정 v0.2](pilot/P2-SCORING-ADDENDUM.md)는 이 과제에 우선 적용된다. 독립 세션 실행 도구가 없어 실제 A/B/D 실행은 아직 0회. Alpha 선제 제작은 Phase 2/4 병행이며 최종 출시 조건 변경이 아니다. P1~P5 공개 pilot 및 기준 자산 준비 완료, 최종 holdout 미확정. 첫 P2 A/B/D 독립 결과 확보를 우선한다. [RepoReuse 사례 감사](../research/2026-12-16-reporeuse-and-tft-case.md)는 재사용 이름 참조와 실제 적용 검증의 차이에 대한 근거이며 출시 성능 실험이 아니다.
+
+## 10. 적응형 연구 가설 (H13)
+
+사용자 지시에 따라 정답 성격과 관측 가능성, 목적함수 및 해결책의 존재 여부가 다른 하위 문제별로 우선 연구 행동을 조정하는 [평가 보조안](ADAPTIVE_RESEARCH_DIAGNOSTIC.md)을 작성했다. 기존 평가 기준·실험 결과·동결 P1 계획은 수정하지 않는다. 유형별 수치 가중치 및 출시 기준을 사후 변경하지 않는다. Alpha.3 적응형 후보는 별도 실험 전 우위 미확정. 현재 P2/P3 사용자 제공 7응답을 내용 감사했고 실제 도구 trace 및 독립 설정은 미확인이다. §9는 최초 실행 전 준비의 역사적 기록이며 현재 상태는 CURRENT_STATE.md 참조.

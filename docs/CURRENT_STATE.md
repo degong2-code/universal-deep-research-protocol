@@ -38,16 +38,18 @@
 - [P3 최초 4군 결과](../benchmarks/pilot/P3-FIRST-RUN.md): 원본 4개 해시/길이 확인 및 핵심 원문 재감사. 보고서 고정 F/V A/B/D2 2/11, D1 5/11; 판단 9/10 전 군. D2만 엄격한 발견형 질의 2/12(첫 4개 중 1), afest/AgathonLi/tagteam-ai의 구체적 메커니즘 발굴 및 staleness 한계의 정확한 해석. A Carry Forward, B Anthropic evaluator, D1 Project Continuity도 유용. D2 출력 공백 분리 수 D1 대비 +21.75%, 고정 recall 감소, SHA 고정 미완료. 실제 독립 성능·비용·우월성 NA. Alpha.1/2 불변, Alpha.3 미작성. 누적 제출 7개.
 - [P1 4군 회귀 비교 계획](../benchmarks/pilot/P1-ROUND1-PLAN.md) 및 D2 추가 입력. 기존 P1 기준/입력 유지. 실행 0회.
 
+- 사용자 지시에 따른 [적응형 연구 설계](../research/2026-12-16-adaptive-research.md): 하위 문제별 규칙 복원/불확실 판단/계산 최적화/해결 체계 설계, 정답 존재와 접근 가능성 구분. NASA 표준 소개·Cochrane·NEOS·OR-Tools·최적화 평가 문헌 일부 조회, 합성 5개 조합 산술 검산. H13 추가. [Alpha.3 후보](../protocol/candidates/UDRP-alpha.3.md) 작성(Alpha.2 대비 연구 중심 조정 단락과 이름 검색 예외), [평가 보조안](../benchmarks/ADAPTIVE_RESEARCH_DIAGNOSTIC.md) 작성. 수치 가중치 고정 없음. Alpha.1/2 및 기존 모든 동결 입력/평가 유지. Alpha.3 독립 실행 0회; P1 기존 4군 계획 우선.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
 - P2 3개, P3 4개 사용자 제공 응답 내용 감사 완료. 반복 실행/실제 도구 로그 및 모델·독립 조건 확인, 블라인드 채점, P1/P4/P5 및 holdout·다른 모델 비교 미수행. 현재 채팅은 독립 baseline 실행자로 사용 불가.
-- UDRP.md Alpha.1 동결 유지, 별도 Alpha.2 후보 P3 비교 1회(성능 우위 미입증). G0~G11 출시 게이트 모두 NOT_RUN. BASE-01 사용자 제공 7응답 확보(실행 환경 및 trace 미확인), 직접 독립 실행 도구는 없음.
+- UDRP.md Alpha.1 동결 유지, 별도 Alpha.2 후보 P3 비교 1회(성능 우위 미입증), Alpha.3 적응형 연구 후보 미실행. G0~G11 출시 게이트 모두 NOT_RUN. BASE-01 사용자 제공 7응답 확보(실행 환경 및 trace 미확인), 직접 독립 실행 도구는 없음.
 - 공개 저장소는 실제 확인됨. 라이선스 확정·배포·외부 비용/API 사용 승인 없음.
 
 ## 다음 작업
 
-1. #3 EVAL-02/BASE-01: P2 최초 응답의 모델/환경/독립성 기록 보완(확인 가능한 범위). P1 A/B/D1/D2 4군 동등 조건 실행 및 P5 비개발 전이 검증을 우선한다. Alpha.2 후보 동결 유지. 결과를 보고 개선 후보의 효과/부작용 분석. 첫 결과로 우월성 확정 금지.
+1. #3 EVAL-02/BASE-01: P2 최초 응답의 모델/환경/독립성 기록 보완(확인 가능한 범위). P1 A/B/D1/D2 4군 동등 조건 실행 및 P5 비개발 전이 검증을 우선한다. Alpha.2 후보 동결 유지. Alpha.3는 별도 향후 동등 조건 비교 후보로 보존. 결과를 보고 개선 후보의 효과/부작용 분석. 첫 결과로 우월성 확정 금지.
 2. #2 RES-02/03: Prior Scout, Tool Scout, RepoMind, search-first 등 직접 선행 Skill의 구체적 규칙·평가·실패 사례 추가 감사. native code/issue/fork 및 다국어/패키지 탐색 추가(이번 부분 실측 완료). H01~H07 후보 검증.
 3. #1 EVAL-01: 기존 scorer 및 비교군 검증, 공개 pilot의 실제 결과로 기준 조정(최종 holdout 전 동결).
 4. RES-01/02 병행. 동결된 alpha는 결과를 본 후 덮어쓰지 말고 새 버전으로 개선; 비교 실험을 통해 효과 없는 규칙을 제거. 별도 플랫폼 개발 금지.
