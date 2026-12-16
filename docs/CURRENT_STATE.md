@@ -28,6 +28,8 @@
 
 - [금융 분야 실제 적용 smoke](../research/2026-12-16-finance-application-smoke.md): Actual Budget API/import 공식 원문, UpstageAI 국내 세무 계산 및 finance-ai-skills 실제 파일/테스트 일부 조사. 연금소득과 납입 공제 구별, 법령 직접 원문 접근 차단으로 계산 승인 보류. 현재 채팅의 비독립 개발 조사(비교 실험 아님). [P4 과제](../benchmarks/pilot/P4-task.md) 및 기준·입력 3개 추가. P1~P5 모두 준비, 독립 A/B/D 0회. 추가 준비 과제 확대보다 P2 독립 결과가 최우선 병목.
 
+- [실험 직전 무결성 감사](../benchmarks/pilot/PREFLIGHT.md): 15개 입력 재조회, 5개 과제의 A/B/D 동일 목표·공통 조건 및 D의 Alpha.1 전문 일치 확인. P2 F/V 합성 채점 산술/오류 검사 8개 통과. P2 개별 실행 TXT 3개를 로컬 생성하고 Git blob SHA 일치 확인. 독립 실행 도구 재검색 결과 새 세션 실행 기능 없음. A/B/D 0회; 연구 성능 검증이 아닌 preflight. 추가 과제/규칙 확대 중지, 실제 응답 확보만이 다음 핵심 작업.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
