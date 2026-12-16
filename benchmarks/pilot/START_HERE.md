@@ -12,11 +12,11 @@
 
 평가자에게 돌려줄 것: 3개 답변 전체, 사용한 모델/설정, 검색 도구 사용 가능 여부, 실제 검색·조회 기록(관측 불가한 항목은 표시). 별도의 요약은 필요 없다. 공개 repo에 올리기 전에 비공개 정보가 없는지 확인한다.
 
-평가에는 [P2-SCORING-ADDENDUM.md](P2-SCORING-ADDENDUM.md)와 P2-reference.md, RUN_GUIDE.md를 사용한다. 이들은 실행자에게 제공하지 않는다. 최초 결과는 비교 가능성 확인용이며 출시 게이트를 통과시키지 않는다. 독립 실행 환경을 이 개발 채팅에서 호출할 수 없어 실제 실행 0회.
+평가에는 [P2-SCORING-ADDENDUM.md](P2-SCORING-ADDENDUM.md)와 P2-reference.md, RUN_GUIDE.md를 사용한다. 이들은 실행자에게 제공하지 않는다. 최초 결과는 비교 가능성 확인용이며 출시 게이트를 통과시키지 않는다. P2 사용자 제공 응답 3개 확보 및 내용 감사 완료. 모델/도구 원본 로그 등은 미확인.
 
-## 추가 공개 pilot: P3 AI 프로젝트 연속성
+## 현재 실행 우선순위: P3 AI 프로젝트 연속성
 
-[P3-A](prompts/P3-A.txt) · [P3-B](prompts/P3-B.txt) · [P3-D](prompts/P3-D.txt). P2와 같은 방식으로 각각 별도의 새 채팅에서 실행한다. 평가자만 P3-reference.md를 읽는다. 두 과제 모두 최종 holdout 아님. P3 준비 완료, 실행 0회.
+[P3-A](prompts/P3-A.txt) · [P3-B](prompts/P3-B.txt) · [P3-D](prompts/P3-D.txt). P2와 같은 방식으로 각각 별도의 새 채팅에서 실행한다. 평가자만 P3-reference.md를 읽는다. 두 과제 모두 최종 holdout 아님. P3 준비 완료, 실행 0회. **이번에는 [D2](prompts/P3-D2.txt) 개선 후보까지 포함해 A/B/D/D2 총 4개 독립 세션**으로 비교한다. 동일 모델/추론 설정·입력 방식 사용. 기준 문서/기존 결과는 실행 세션에 제공하지 않는다.
 
 ## P5 비개발 분야 근거 통합
 

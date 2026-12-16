@@ -32,6 +32,9 @@
 
 - [P2 최초 비교 결과](../benchmarks/pilot/P2-FIRST-RUN.md): 사용자 제공 A/B/D 답변 3개 전체 분석 및 핵심 원문 재조회. 답변상 발견 75% 동률, 고정 기준 검증 주장 A/D 25%, B 0%, 판단 9/10 동률. 실제 수행 trace·모델/설정·독립 조건 미제공으로 수행 검증 NA. D의 Docling 이슈/구현 발견은 가치 있으나 #2976 의미 오기, 모두 소규모 통합 구현 누락 및 이름 중심 탐색. [Alpha.2 후보](../protocol/candidates/UDRP-alpha.2.md) 및 [변경 근거](../protocol/candidates/ALPHA2-RATIONALE.md) 작성; Alpha.1 유지, 후보 성능 미검증. 원문 파일 해시만 공개 기록, 제출 원문 미업로드.
 
+- [P2 발견형 질의 사후 진단](../research/2026-12-16-product-free-query-smoke.md): 실제 제품명 없는 웹 질의 3개로 PaddleDoc 재발견 및 신규 후보 local-invoice-ocr 등 발굴, pinned 소스/테스트 일부 조회. 권리·적합성 미확정. 비독립 기전 검증, P2 결과/Alpha.1/2 불변. 제출 원본 SHA-256 재계산으로 P2 B 해시 기록 정정(점수 변경 없음).
+- [P3 4군 실행 계획](../benchmarks/pilot/P3-ROUND1-PLAN.md) 사전 동결. 기존 A/B/D1에 별도 D2 입력 추가, 로컬 TXT 4개 Git blob 일치 검증. 기존 기준 분모 11 및 판단 점수 유지, 탐색형 질의/활용 가치/구현 오류/비용 보조 진단을 사전 정의. P3 응답 0회.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
@@ -41,7 +44,7 @@
 
 ## 다음 작업
 
-1. #3 EVAL-02/BASE-01: P2 최초 응답의 모델/환경/독립성 기록 보완(확인 가능한 범위). P3 A/B/D1 또는 P2 반복 A/B/D1 및 D2 후보 비교를 동일 조건으로 실행. 결과를 보고 개선 후보의 효과/부작용 분석. 첫 결과로 우월성 확정 금지.
+1. #3 EVAL-02/BASE-01: P2 최초 응답의 모델/환경/독립성 기록 보완(확인 가능한 범위). P3 A/B/D1/D2 4군 동등 조건 실행을 우선한다(수동 독립 세션). 결과를 보고 개선 후보의 효과/부작용 분석. 첫 결과로 우월성 확정 금지.
 2. #2 RES-02/03: Prior Scout, Tool Scout, RepoMind, search-first 등 직접 선행 Skill의 구체적 규칙·평가·실패 사례 추가 감사. native code/issue/fork 및 다국어/패키지 탐색 추가(이번 부분 실측 완료). H01~H07 후보 검증.
 3. #1 EVAL-01: 기존 scorer 및 비교군 검증, 공개 pilot의 실제 결과로 기준 조정(최종 holdout 전 동결).
 4. RES-01/02 병행. 동결된 alpha는 결과를 본 후 덮어쓰지 말고 새 버전으로 개선; 비교 실험을 통해 효과 없는 규칙을 제거. 별도 플랫폼 개발 금지.
