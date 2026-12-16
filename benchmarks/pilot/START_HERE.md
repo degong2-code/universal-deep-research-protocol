@@ -14,18 +14,20 @@
 
 평가에는 [P2-SCORING-ADDENDUM.md](P2-SCORING-ADDENDUM.md)와 P2-reference.md, RUN_GUIDE.md를 사용한다. 이들은 실행자에게 제공하지 않는다. 최초 결과는 비교 가능성 확인용이며 출시 게이트를 통과시키지 않는다. P2 사용자 제공 응답 3개 확보 및 내용 감사 완료. 모델/도구 원본 로그 등은 미확인.
 
-## 현재 실행 우선순위: P3 AI 프로젝트 연속성
+## P3 AI 프로젝트 연속성
 
-[P3-A](prompts/P3-A.txt) · [P3-B](prompts/P3-B.txt) · [P3-D](prompts/P3-D.txt). P2와 같은 방식으로 각각 별도의 새 채팅에서 실행한다. 평가자만 P3-reference.md를 읽는다. 두 과제 모두 최종 holdout 아님. P3 준비 완료, 실행 0회. **이번에는 [D2](prompts/P3-D2.txt) 개선 후보까지 포함해 A/B/D/D2 총 4개 독립 세션**으로 비교한다. 동일 모델/추론 설정·입력 방식 사용. 기준 문서/기존 결과는 실행 세션에 제공하지 않는다.
+[P3-A](prompts/P3-A.txt) · [P3-B](prompts/P3-B.txt) · [P3-D](prompts/P3-D.txt). P2와 같은 방식으로 각각 별도의 새 채팅에서 실행한다. 평가자만 P3-reference.md를 읽는다. 두 과제 모두 최종 holdout 아님. P3 A/B/D/D2 사용자 제공 답변 4개 확보, 내용 감사 완료. [D2](prompts/P3-D2.txt) 개선 후보 포함 4군 비교 기록은 P3-FIRST-RUN.md. 동일 모델/추론 설정·입력 방식 사용. 기준 문서/기존 결과는 실행 세션에 제공하지 않는다.
 
 ## P5 비개발 분야 근거 통합
 
 [P5-A](prompts/P5-A.txt) · [P5-B](prompts/P5-B.txt) · [P5-D](prompts/P5-D.txt). 동일 조건으로 독립 세션 실행. 평가자만 P5-reference.md를 읽는다. 세 과제 모두 공개 개발용이며 최종 holdout 아님. 실행 0회.
 
-## P1 TFT 전투 계산 엔진 (회귀 과제)
+## 다음 실행 우선순위: P1 TFT 전투 계산 엔진 (회귀 과제)
 
 [P1-A](prompts/P1-A.txt) · [P1-B](prompts/P1-B.txt) · [P1-D](prompts/P1-D.txt). 이미 설계에 활용한 연구이므로 holdout 불가. P1/P2/P3/P5 총 12개 동결 입력 준비. 사용자의 초기 부담을 줄이기 위해 **P2 A/B/D 각 1회부터** 확보한다. 전 과제 동시 실행 필요 없음.
 
 ## P4 가상 개인 재무관리
 
 [P4-A](prompts/P4-A.txt) · [P4-B](prompts/P4-B.txt) · [P4-D](prompts/P4-D.txt). P1~P5 총 15개 입력 준비. 전부 공개 개발용이며 holdout 아님. 최초 P2 3회 우선, 전체 실행은 필요에 따라 확대.
+
+P1 [D2](prompts/P1-D2.txt) 추가. P1 A/B/D1/D2 동일 조건 비교. 실행자는 평가자 기준 및 기존 TFT 연구를 읽지 않는다. P2/P3 누적 사용자 제공 답변 7개, 원본 도구 trace 미확인.

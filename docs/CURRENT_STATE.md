@@ -1,6 +1,6 @@
 # CURRENT_STATE — 최신 상태
 
-2026-12-16 KST / Phase 0 완료, Phase 1·3 소스 감사, Phase 2 사용자 제공 P2 A/B/D 3응답 확보, Phase 5 최초 비블라인드 내용 감사, Phase 6 개선 후보 작성.
+2026-12-16 KST / Phase 0 완료, Phase 1·3 소스 감사, Phase 2/5 사용자 제공 P2 3 + P3 4응답 내용 감사, Phase 6 Alpha.2 후보 비교 1회.
 
 ## 실제 확인·작업
 
@@ -35,16 +35,19 @@
 - [P2 발견형 질의 사후 진단](../research/2026-12-16-product-free-query-smoke.md): 실제 제품명 없는 웹 질의 3개로 PaddleDoc 재발견 및 신규 후보 local-invoice-ocr 등 발굴, pinned 소스/테스트 일부 조회. 권리·적합성 미확정. 비독립 기전 검증, P2 결과/Alpha.1/2 불변. 제출 원본 SHA-256 재계산으로 P2 B 해시 기록 정정(점수 변경 없음).
 - [P3 4군 실행 계획](../benchmarks/pilot/P3-ROUND1-PLAN.md) 사전 동결. 기존 A/B/D1에 별도 D2 입력 추가, 로컬 TXT 4개 Git blob 일치 검증. 기존 기준 분모 11 및 판단 점수 유지, 탐색형 질의/활용 가치/구현 오류/비용 보조 진단을 사전 정의. P3 응답 0회.
 
+- [P3 최초 4군 결과](../benchmarks/pilot/P3-FIRST-RUN.md): 원본 4개 해시/길이 확인 및 핵심 원문 재감사. 보고서 고정 F/V A/B/D2 2/11, D1 5/11; 판단 9/10 전 군. D2만 엄격한 발견형 질의 2/12(첫 4개 중 1), afest/AgathonLi/tagteam-ai의 구체적 메커니즘 발굴 및 staleness 한계의 정확한 해석. A Carry Forward, B Anthropic evaluator, D1 Project Continuity도 유용. D2 출력 공백 분리 수 D1 대비 +21.75%, 고정 recall 감소, SHA 고정 미완료. 실제 독립 성능·비용·우월성 NA. Alpha.1/2 불변, Alpha.3 미작성. 누적 제출 7개.
+- [P1 4군 회귀 비교 계획](../benchmarks/pilot/P1-ROUND1-PLAN.md) 및 D2 추가 입력. 기존 P1 기준/입력 유지. 실행 0회.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
-- P2 최초 사용자 제공 응답 3개 내용 감사 완료. 반복 실행/실제 도구 로그 및 모델·독립 조건 확인, 블라인드 채점, P1/P3/P4/P5 및 holdout·다른 모델 비교 미수행. 현재 채팅은 독립 baseline 실행자로 사용 불가.
-- UDRP.md Alpha.1 동결 유지, 별도 Alpha.2 후보 미검증. G0~G11 출시 게이트 모두 NOT_RUN. BASE-01 최초 사용자 제공 A/B/D 3응답 확보(실행 환경 및 trace 미확인), 직접 독립 실행 도구는 없음.
+- P2 3개, P3 4개 사용자 제공 응답 내용 감사 완료. 반복 실행/실제 도구 로그 및 모델·독립 조건 확인, 블라인드 채점, P1/P4/P5 및 holdout·다른 모델 비교 미수행. 현재 채팅은 독립 baseline 실행자로 사용 불가.
+- UDRP.md Alpha.1 동결 유지, 별도 Alpha.2 후보 P3 비교 1회(성능 우위 미입증). G0~G11 출시 게이트 모두 NOT_RUN. BASE-01 사용자 제공 7응답 확보(실행 환경 및 trace 미확인), 직접 독립 실행 도구는 없음.
 - 공개 저장소는 실제 확인됨. 라이선스 확정·배포·외부 비용/API 사용 승인 없음.
 
 ## 다음 작업
 
-1. #3 EVAL-02/BASE-01: P2 최초 응답의 모델/환경/독립성 기록 보완(확인 가능한 범위). P3 A/B/D1/D2 4군 동등 조건 실행을 우선한다(수동 독립 세션). 결과를 보고 개선 후보의 효과/부작용 분석. 첫 결과로 우월성 확정 금지.
+1. #3 EVAL-02/BASE-01: P2 최초 응답의 모델/환경/독립성 기록 보완(확인 가능한 범위). P1 A/B/D1/D2 4군 동등 조건 실행 및 P5 비개발 전이 검증을 우선한다. Alpha.2 후보 동결 유지. 결과를 보고 개선 후보의 효과/부작용 분석. 첫 결과로 우월성 확정 금지.
 2. #2 RES-02/03: Prior Scout, Tool Scout, RepoMind, search-first 등 직접 선행 Skill의 구체적 규칙·평가·실패 사례 추가 감사. native code/issue/fork 및 다국어/패키지 탐색 추가(이번 부분 실측 완료). H01~H07 후보 검증.
 3. #1 EVAL-01: 기존 scorer 및 비교군 검증, 공개 pilot의 실제 결과로 기준 조정(최종 holdout 전 동결).
 4. RES-01/02 병행. 동결된 alpha는 결과를 본 후 덮어쓰지 말고 새 버전으로 개선; 비교 실험을 통해 효과 없는 규칙을 제거. 별도 플랫폼 개발 금지.
