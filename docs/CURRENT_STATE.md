@@ -42,6 +42,8 @@
 
 - [P6 합성 최적화 과제](../benchmarks/pilot/P6-task.md) 및 [정확 기준](../benchmarks/pilot/P6-reference.md): 40점 4스탯, 12,341개 전수와 4,598개 지배성 축소 비교, 도구 내 동일 저장 스크립트 11/11 검산. 강건 목적 및 탐욕 반례 포함. 실제 게임/연구 성능 검증 아님. [적응형 비교 계획](../benchmarks/pilot/ADAPTIVE-ROUND1-PLAN.md) 동결, P6 A/B/D2/D3 및 P5 D2/D3 추가. P1 기존 4군 계획 유지. P5/P6 D2-D3 쌍 비교로 H13 진단, 독립 실행 아직 0회. Alpha.1~3 변경 없음.
 
+- [P6 독립 구현 교차 검증](../benchmarks/pilot/P6-ORACLE-CROSSCHECK.md): Python Fraction으로 예산 0~40 전수 대비 정확한 값·모든 동률 41/41, 탐욕 2/2. 지배성·오목 이차식 축소 40점 621개, 500점 11,091개 실제 평가(500점 전수 미실행). P5/P6 D2/D3 입력 4/4 일치. 평가자 계산 검증이지 독립 모델 연구 성능 아님. 기존 기준/프로토콜 불변, 신규 답변 없음.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.

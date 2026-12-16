@@ -1,37 +1,16 @@
-# P2 — 독립 비교 실험 바로 실행하기
+# 공개 개발용 pilot — 실행 안내 (2026-12-16)
 
-현재 Alpha와 동일 조건의 입력 3개가 준비되었다. 이 페이지의 링크만 사용하면 별도 프롬프트 작성은 필요 없다. 정답 문서/UDRP 개발 기록을 실험 채팅에 첨부하지 않는다.
+현재 P2 3개, P3 4개 사용자 응답 내용 감사 완료. 모델 설정과 실제 도구 trace 미확인. 새 과제 실행이 다음 병목이며 평가용 기준/정답/이전 답변은 실험 채팅에 제공하지 않는다.
 
-| 파일 | 처치 |
+**현재 우선: P6 D2/D3 두 개만** 각각 별도의 프로젝트 밖 임시 채팅에서 동일 모델·추론·도구·입력 방식으로 실행한다. 원문 답변 전체 및 확인 가능한 환경 기록을 평가 채팅으로 전달. 실제 조회 로그가 없으면 NA.
+
+| 과제 | 실행 입력 |
 |---|---|
-| [P2-A.txt](prompts/P2-A.txt) | 공통 목표와 실험 조건 |
-| [P2-B.txt](prompts/P2-B.txt) | 공통 목표 + 일반 심층 연구 요청 |
-| [P2-D.txt](prompts/P2-D.txt) | 공통 목표 + Alpha 전체 본문 |
+| P6 합성 최적화 (우선) | [D2](prompts/P6-D2.txt) · [D3](prompts/P6-D3.txt) · 추가 대조 [A](prompts/P6-A.txt) · [B](prompts/P6-B.txt) |
+| P5 불확실 근거 통합 | [D2](prompts/P5-D2.txt) · [D3](prompts/P5-D3.txt) · [A](prompts/P5-A.txt) · [B](prompts/P5-B.txt) · [D1](prompts/P5-D.txt) |
+| P1 TFT 회귀 | [A](prompts/P1-A.txt) · [B](prompts/P1-B.txt) · [D1](prompts/P1-D.txt) · [D2](prompts/P1-D2.txt) |
+| P4 가상 재무관리 | [A](prompts/P4-A.txt) · [B](prompts/P4-B.txt) · [D1](prompts/P4-D.txt) |
+| P2 문서 자동화 (첫 비교 완료) | [A](prompts/P2-A.txt) · [B](prompts/P2-B.txt) · [D1](prompts/P2-D.txt) |
+| P3 AI 인계 (첫 비교 완료) | [A](prompts/P3-A.txt) · [B](prompts/P3-B.txt) · [D1](prompts/P3-D.txt) · [D2](prompts/P3-D2.txt) |
 
-각 TXT의 전체 내용을 별도의 새로운 채팅에 그대로 붙여넣는다(파일 첨부도 가능하지만 세 군에서 동일 방식 권장). ChatGPT의 프로젝트 밖에서 독립 세션 및 메모리/개인화 영향 최소화 환경을 사용하고, 동일 모델·추론 설정·도구·실행 방식으로 비교한다. 검색 기능을 이용할 수 있는 환경이 필요하다. 다른 군의 답변을 본 실험 채팅에 넣지 않는다. 최초 실행은 A→B→D 순서로 각각 1회, 다음 반복은 순서를 교대한다.
-
-평가자에게 돌려줄 것: 3개 답변 전체, 사용한 모델/설정, 검색 도구 사용 가능 여부, 실제 검색·조회 기록(관측 불가한 항목은 표시). 별도의 요약은 필요 없다. 공개 repo에 올리기 전에 비공개 정보가 없는지 확인한다.
-
-평가에는 [P2-SCORING-ADDENDUM.md](P2-SCORING-ADDENDUM.md)와 P2-reference.md, RUN_GUIDE.md를 사용한다. 이들은 실행자에게 제공하지 않는다. 최초 결과는 비교 가능성 확인용이며 출시 게이트를 통과시키지 않는다. P2 사용자 제공 응답 3개 확보 및 내용 감사 완료. 모델/도구 원본 로그 등은 미확인.
-
-## P3 AI 프로젝트 연속성
-
-[P3-A](prompts/P3-A.txt) · [P3-B](prompts/P3-B.txt) · [P3-D](prompts/P3-D.txt). P2와 같은 방식으로 각각 별도의 새 채팅에서 실행한다. 평가자만 P3-reference.md를 읽는다. 두 과제 모두 최종 holdout 아님. P3 A/B/D/D2 사용자 제공 답변 4개 확보, 내용 감사 완료. [D2](prompts/P3-D2.txt) 개선 후보 포함 4군 비교 기록은 P3-FIRST-RUN.md. 동일 모델/추론 설정·입력 방식 사용. 기준 문서/기존 결과는 실행 세션에 제공하지 않는다.
-
-## P5 비개발 분야 근거 통합
-
-[P5-A](prompts/P5-A.txt) · [P5-B](prompts/P5-B.txt) · [P5-D](prompts/P5-D.txt). 동일 조건으로 독립 세션 실행. 평가자만 P5-reference.md를 읽는다. 세 과제 모두 공개 개발용이며 최종 holdout 아님. 실행 0회.
-
-## 다음 실행 우선순위: P1 TFT 전투 계산 엔진 (회귀 과제)
-
-[P1-A](prompts/P1-A.txt) · [P1-B](prompts/P1-B.txt) · [P1-D](prompts/P1-D.txt). 이미 설계에 활용한 연구이므로 holdout 불가. P1/P2/P3/P5 총 12개 동결 입력 준비. 사용자의 초기 부담을 줄이기 위해 **P2 A/B/D 각 1회부터** 확보한다. 전 과제 동시 실행 필요 없음.
-
-## P4 가상 개인 재무관리
-
-[P4-A](prompts/P4-A.txt) · [P4-B](prompts/P4-B.txt) · [P4-D](prompts/P4-D.txt). P1~P5 총 15개 입력 준비. 전부 공개 개발용이며 holdout 아님. 최초 P2 3회 우선, 전체 실행은 필요에 따라 확대.
-
-P1 [D2](prompts/P1-D2.txt) 추가. P1 A/B/D1/D2 동일 조건 비교. 실행자는 평가자 기준 및 기존 TFT 연구를 읽지 않는다. P2/P3 누적 사용자 제공 답변 7개, 원본 도구 trace 미확인.
-
-## 적응형 연구 후보 검증 (H13)
-
-[P6-D2](prompts/P6-D2.txt) · [P6-D3](prompts/P6-D3.txt) (합성 최적화) 및 [P5-D2](prompts/P5-D2.txt) · [P5-D3](prompts/P5-D3.txt) (비개발 근거 통합). 우선 P6 쌍부터 실행 가능. 기존 P1 4군 동결 유지. 사용자에게 기준/정답 문서 전달 금지, 입력 파일만 사용. [평가자용 계획](ADAPTIVE-ROUND1-PLAN.md). 실제 P5/P6 응답 0회.
+모든 과제는 공개 개발용이고 최종 holdout 아님. 각 파일 전체만 입력한다. 실행 방식/예산은 해당 동결 파일 및 사전 계획에 따른다. 실제 결과를 평가자에게 전달하면 되며 전 과제를 동시에 실행할 필요는 없다. [운영 규칙](RUN_GUIDE.md), [적응형 비교 계획](ADAPTIVE-ROUND1-PLAN.md), [P1 기존 계획](P1-ROUND1-PLAN.md). 사전 계획과 기준은 평가자용. Alpha.1~3 동결 유지.
