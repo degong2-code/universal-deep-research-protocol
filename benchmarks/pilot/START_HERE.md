@@ -17,3 +17,7 @@
 ## 추가 공개 pilot: P3 AI 프로젝트 연속성
 
 [P3-A](prompts/P3-A.txt) · [P3-B](prompts/P3-B.txt) · [P3-D](prompts/P3-D.txt). P2와 같은 방식으로 각각 별도의 새 채팅에서 실행한다. 평가자만 P3-reference.md를 읽는다. 두 과제 모두 최종 holdout 아님. P3 준비 완료, 실행 0회.
+
+## P5 비개발 분야 근거 통합
+
+[P5-A](prompts/P5-A.txt) · [P5-B](prompts/P5-B.txt) · [P5-D](prompts/P5-D.txt). 동일 조건으로 독립 세션 실행. 평가자만 P5-reference.md를 읽는다. 세 과제 모두 공개 개발용이며 최종 holdout 아님. 실행 0회.
