@@ -73,6 +73,8 @@
 
 - [Dogfooding 05](../research/2026-12-16-dogfooding-05.md): Repo Scout composer/compat/test 실제 구현 재감사, Paperless 원본/아카이브 선택과 Docling+Core 실제 입출력·provenance/셀 offsets·권리 확인. P2 결합 설계 및 계약/수락 조건 도출(실제 통합 미실행). 다기능 자산/필수 제약·미확인/연결 비용 JS 합성 예시 전수 검산. P1 Riot FAQ 이번 실제 반환 본문에서 Set18 전환 발표 일정 확인, 기존 웹 감사의 당시 실행 증거 범위 명시, 오류 flag 조건부. 동일 P6 로컬 blob/해시와 Python 41/41·탐욕2/2 재실행 확인. Alpha.1~4/Cmp/출시 기준 유지. 신규 독립 응답 없음, P2 Cmp/D4 기존 비교가 다음 병목.
 
+- [Dogfooding 06](../research/2026-12-16-dogfooding-06.md): P2-Cmp/D4 목표·공통 조건·Alpha.4 전문 일치 검산, 기존 P2 파일 3/3 메타데이터 대조, Paperless/PaddleDoc 관련 pinned 원문 재조회. Python 표준 라이브러리 합성 반례 3개 그룹 통과(수신 사건/raw/첨부 식별, MIME 중첩, 파생본 식별). 이전 웹 확인 주장의 당시 원시 도구 기록은 인증하지 않음. 동결 기준/입력 불변, 독립 비교 대기. 자체 연구 확장보다 독립 비교 확보 우선.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
