@@ -68,3 +68,7 @@ Run ID, task/version, protocol/hash, arm, model/settings, date/region, tools ava
 ## 8. 추가 평가 자산 후보
 
 [확장 조사](../research/2026-12-16-discovery-evaluation-audit.md)의 DevDex는 저장소/문서/이슈 검색의 객관 채점 보조 지표 후보. DRB II는 세부 주장·분석 평가 참고. 어느 것도 재사용 준비도·조합의 호환성·실제 중복 개발 감소의 독립 검증을 대체하지 않는다. 기존 데이터와 코드 라이선스 분리 확인. 현재까지 실험하지 않았다.
+
+## 9. 최초 실행 준비 상태
+
+[P2 공개 개발용 pilot](pilot/START_HERE.md)의 Alpha 및 A/B/D 입력을 실행 전 동결했다. [채점 보정 v0.2](pilot/P2-SCORING-ADDENDUM.md)는 이 과제에 우선 적용된다. 독립 세션 실행 도구가 없어 실제 A/B/D 실행은 아직 0회. Alpha 선제 제작은 Phase 2/4 병행이며 최종 출시 조건 변경이 아니다. P2 외 과제 및 최종 holdout은 미확정.
