@@ -67,6 +67,8 @@
 
 - [Dogfooding 02](../research/2026-12-16-dogfooding-02.md): 로컬 제출 원본 메타데이터 19/19 대조, P6 동일 Git blob/SHA256 복원 후 실제 Python 실행 41/41 및 탐욕2/2 통과, B500 축소 결과 재현. 중요 웹 원문 7개 이번 실제 응답에서 재확인, 나머지 과거 웹 조회 주장은 현 회차 재감사 보류. P2 B 해시 정정 경계, P3 실제 실행 전 동결 시각 미확인 명시. P2 native 기능 검색 2개에서 기존 중요 자산 재발견 실패(상위8개 범위), 검색 확대만으로 성과 보장 아님. 기존 보고서 점수·Alpha.1~4·Cmp·G0~G11 불변, 독립 비교 추가 없음.
 
+- [Dogfooding 03](../research/2026-12-16-dogfooding-03.md): native 저장소 검색 5질의×8결과(39 고유 이름), 기능 분해/name·description/README·별점 필드 전환. UniversalInvoiceMail(별2, 기존 후보와 계보 중복 가능), InvoiceFlowAI(외부 LLM 경로 주의), 이메일·문서 필드 추출 비교 연구 실제 구현/테스트·결과 파일·라이선스 부분 감사. git-search-dorker 실제 builder의 primary/strict/broad 확인. 기존 R4 회수 실패 및 선택적 진단 한계 기록. 로컬 19개 원본 메타데이터와 P6 oracle 41/41·탐욕2/2 재확인. 새 Alpha·독립 실험 없음. P2 Cmp/D4 기존 입력 유지.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
