@@ -1,6 +1,6 @@
 # CURRENT_STATE — 최신 상태
 
-2026-12-16 KST / Phase 0 완료, Phase 1·3 소스 감사, Phase 2 독립 실행 차단, Phase 4 Alpha 실험본 작성.
+2026-12-16 KST / Phase 0 완료, Phase 1·3 소스 감사, Phase 2 사용자 제공 P2 A/B/D 3응답 확보, Phase 5 최초 비블라인드 내용 감사, Phase 6 개선 후보 작성.
 
 ## 실제 확인·작업
 
@@ -30,16 +30,18 @@
 
 - [실험 직전 무결성 감사](../benchmarks/pilot/PREFLIGHT.md): 15개 입력 재조회, 5개 과제의 A/B/D 동일 목표·공통 조건 및 D의 Alpha.1 전문 일치 확인. P2 F/V 합성 채점 산술/오류 검사 8개 통과. P2 개별 실행 TXT 3개를 로컬 생성하고 Git blob SHA 일치 확인. 독립 실행 도구 재검색 결과 새 세션 실행 기능 없음. A/B/D 0회; 연구 성능 검증이 아닌 preflight. 추가 과제/규칙 확대 중지, 실제 응답 확보만이 다음 핵심 작업.
 
+- [P2 최초 비교 결과](../benchmarks/pilot/P2-FIRST-RUN.md): 사용자 제공 A/B/D 답변 3개 전체 분석 및 핵심 원문 재조회. 답변상 발견 75% 동률, 고정 기준 검증 주장 A/D 25%, B 0%, 판단 9/10 동률. 실제 수행 trace·모델/설정·독립 조건 미제공으로 수행 검증 NA. D의 Docling 이슈/구현 발견은 가치 있으나 #2976 의미 오기, 모두 소규모 통합 구현 누락 및 이름 중심 탐색. [Alpha.2 후보](../protocol/candidates/UDRP-alpha.2.md) 및 [변경 근거](../protocol/candidates/ALPHA2-RATIONALE.md) 작성; Alpha.1 유지, 후보 성능 미검증. 원문 파일 해시만 공개 기록, 제출 원문 미업로드.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
-- P2 공개 pilot 과제/기준/채점 초안 마련. 실행 전 동등 조건 동결, 독립 A/B 실행 및 채점, P1~P5 pilot 준비 완료, holdout·다른 모델 비교 미수행. 현 채팅은 P2 기준 자산을 이미 읽어 독립 baseline으로 사용 불가.
-- UDRP.md Alpha 작성, 성능 미검증. G0~G11 출시 게이트 모두 NOT_RUN. BASE-01은 독립 새 모델 세션 호출 도구 미발견으로 BLOCKED(환경), A/B/D 실행 0회.
+- P2 최초 사용자 제공 응답 3개 내용 감사 완료. 반복 실행/실제 도구 로그 및 모델·독립 조건 확인, 블라인드 채점, P1/P3/P4/P5 및 holdout·다른 모델 비교 미수행. 현재 채팅은 독립 baseline 실행자로 사용 불가.
+- UDRP.md Alpha.1 동결 유지, 별도 Alpha.2 후보 미검증. G0~G11 출시 게이트 모두 NOT_RUN. BASE-01 최초 사용자 제공 A/B/D 3응답 확보(실행 환경 및 trace 미확인), 직접 독립 실행 도구는 없음.
 - 공개 저장소는 실제 확인됨. 라이선스 확정·배포·외부 비용/API 사용 승인 없음.
 
 ## 다음 작업
 
-1. #3 EVAL-02/BASE-01: P2 A1/B1/D1 동결 프롬프트를 독립 세션에서 실행하고 원본을 확보해 채점. 사용자 수동 실행 또는 승인된 별도 환경 필요. P1/P3/P4/P5도 실행 가능. 우선 P2의 A/B/D 한 세트 결과 확보에 집중. 별도 실행 환경 미확보 상태에서는 성능 판단이나 Alpha.2 변경 금지.
+1. #3 EVAL-02/BASE-01: P2 최초 응답의 모델/환경/독립성 기록 보완(확인 가능한 범위). P3 A/B/D1 또는 P2 반복 A/B/D1 및 D2 후보 비교를 동일 조건으로 실행. 결과를 보고 개선 후보의 효과/부작용 분석. 첫 결과로 우월성 확정 금지.
 2. #2 RES-02/03: Prior Scout, Tool Scout, RepoMind, search-first 등 직접 선행 Skill의 구체적 규칙·평가·실패 사례 추가 감사. native code/issue/fork 및 다국어/패키지 탐색 추가(이번 부분 실측 완료). H01~H07 후보 검증.
 3. #1 EVAL-01: 기존 scorer 및 비교군 검증, 공개 pilot의 실제 결과로 기준 조정(최종 holdout 전 동결).
 4. RES-01/02 병행. 동결된 alpha는 결과를 본 후 덮어쓰지 말고 새 버전으로 개선; 비교 실험을 통해 효과 없는 규칙을 제거. 별도 플랫폼 개발 금지.
