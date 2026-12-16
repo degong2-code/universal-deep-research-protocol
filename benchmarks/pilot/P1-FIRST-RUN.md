@@ -54,3 +54,12 @@ B: Set19 branch 확인 및 명확한 후보 우선순위, tft_rl 실제 성능 �
 
 ## 근거 경계 보완 (Dogfooding 05)
 이전 평가자의 웹 접근 성공·실패 및 정확한 줄번호 전체에 대한 당시 실행 기록은 현재 독립 인증할 수 없다. 이 문서의 원문 확인 주장을 당시 수행의 검증 증거로 확대하지 않는다. 이번 실제 Riot FAQ 원문 재조회에서 2026-06-12 발표(L9–16,30–31)의 세트18 Unreal 전환 및 이후 PC 클라이언트 계획은 확인했다. 이는 발표된 일정이며 실제 전환 완료 여부와 별개다. Set19.1 Data Dragon 배포 변경 및 D3 서술의 전체 문맥까지 이번에 재검증하지 않았으므로 과거 오류 flag는 조건부로 취급한다. 기존 평가 점수는 답변 기반 잠정 기록으로 유지. [Dogfooding 05](../../research/2026-12-16-dogfooding-05.md).
+
+
+## 2026-12-16 추가 근거 확인 — 관측된 검색 결과와 직접 조회의 차이
+제출된 D3 원본 SHA256 0e7ffc08e77da71b1a88de0517a43082e3691f6c3e681734f1a8f4570fe84f6f를 로컬 확인하고 L17, L871의 Set19 기술 기반 전환 서술을 다시 읽었다. 이번 회차 실제 검색 반환 본문/발췌에서 다음을 확인했다.
+- Riot FAQ https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/faq-tft-unreal-migration/ (2026-06-12): Set18 및 8월26일 예정.
+- Riot patch 18.1 https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-18-1/ (2026-08-25): 18.1이 Hextech에서 Unreal로 전환한 첫 live 패치라는 검색 발췌. 직접 열기는 실패.
+- Riot 12월1일 회고 https://teamfighttactics.leagueoflegends.com/en-gb/news/dev/dev-tft-enchanted-wilds-reviewed/ : Set18의 엔진 이전 문제에 관한 사후 회고 검색 발췌. 직접 열기는 실패.
+- https://developer.riotgames.com/docs/tft : 이번 최신 검색 반환 본문은 19.1(12월1일)부터 Unreal 기반 Data Dragon export 변경, 식별자/스키마 변경을 명시. 같은 URL 직접 열기는 4개월 전 스냅샷의 16.15.1 표시(L262–268)를 반환. 최신 검색 본문과 직접 열기 결과의 실제 버전 차이를 확인했다.
+판정: 엔진 이전과 데이터 배포 형식 변경을 구별해야 한다는 기존 지적을 이번에 확보한 공식 출처의 검색 반환 내용이 지지한다. D3의 전환 시점 서술은 공식 자료와 불일치. 다만 live 서버의 실제 전환 실행 관측 및 최신 개발자 문서 전체 직접 접근은 아님. 원래 평가 시점의 조회 성공·실패는 이번 결과로 소급 인증하지 않는다. 기존 점수/기준 유지.
