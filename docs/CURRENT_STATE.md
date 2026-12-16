@@ -63,6 +63,8 @@
 
 - [전략 선택 및 안정성 조사](../research/2026-12-16-strategy-robustness.md): 프롬프트 민감성 및 평가 편향(상반된 연구), PromptEval, Adaptive-RAG 및 복잡성 반대 근거, GEPA 공식 문서/실제 후보 선택 코드·테스트 일부 조회. [3계층 내부 설계 후보](../protocol/STRATEGY_SELECTION_DESIGN.md)와 [안정성 평가 보조안](../benchmarks/ROBUST_EVALUATION.md). 합성 평균/하위 성과, 독립 Bernoulli 0실패 상한 및 최소 실행량 실제 JS 계산. 현재 19응답에 오류율 추정 적용하지 않음. 헌장/G0~G11/동결 입력·Alpha.1~4 불변. P2 Cmp/D4 응답 미확보, 추가 사용자 실험 입력 제작 없음.
 
+- [Dogfooding 01](../research/2026-12-16-dogfooding-01.md): 사용자 제안에 따라 동결 Alpha.4를 자체 개발에 실제 적용. academic-research-skills의 인용 오류/미검증 평가 지시(CC BY-NC) 및 AutoResearchClaw 실제 검증 코드/테스트 일부(MIT) 확인. 조건부 integrity_score가 전체 skipped일 때 1.0 반환하는 사례와 결측 범위 산술 직접 검산. 기존 결측 정책 유지 및 근거·주장·수행 증거 분리. 독립 실험이나 새 후보 승격 아님. P2 Cmp/D4 계획 유지.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
