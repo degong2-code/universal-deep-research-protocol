@@ -65,6 +65,8 @@
 
 - [Dogfooding 01](../research/2026-12-16-dogfooding-01.md): 사용자 제안에 따라 동결 Alpha.4를 자체 개발에 실제 적용. academic-research-skills의 인용 오류/미검증 평가 지시(CC BY-NC) 및 AutoResearchClaw 실제 검증 코드/테스트 일부(MIT) 확인. 조건부 integrity_score가 전체 skipped일 때 1.0 반환하는 사례와 결측 범위 산술 직접 검산. 기존 결측 정책 유지 및 근거·주장·수행 증거 분리. 독립 실험이나 새 후보 승격 아님. P2 Cmp/D4 계획 유지.
 
+- [Dogfooding 02](../research/2026-12-16-dogfooding-02.md): 로컬 제출 원본 메타데이터 19/19 대조, P6 동일 Git blob/SHA256 복원 후 실제 Python 실행 41/41 및 탐욕2/2 통과, B500 축소 결과 재현. 중요 웹 원문 7개 이번 실제 응답에서 재확인, 나머지 과거 웹 조회 주장은 현 회차 재감사 보류. P2 B 해시 정정 경계, P3 실제 실행 전 동결 시각 미확인 명시. P2 native 기능 검색 2개에서 기존 중요 자산 재발견 실패(상위8개 범위), 검색 확대만으로 성과 보장 아님. 기존 보고서 점수·Alpha.1~4·Cmp·G0~G11 불변, 독립 비교 추가 없음.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
