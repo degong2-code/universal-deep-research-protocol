@@ -46,6 +46,8 @@
 
 - [P6 D2/D3 최초 비교](../benchmarks/pilot/P6-FIRST-RUN.md): 사용자 제출 2개 해시/전체 내용 감사. 사전 정확성 6/6·판단 8/8 양군, 제출 D3 자체 코드 평가자 로컬 재실행 및 별도 Fraction 검산. 양군 동일한 안전한 축소 알고리즘, D2 500점 최적값까지 보고/D3 후보 수만 보고, D3 검색 4 vs D2 6(자체 보고), 직접 조회 8 동률, 실제 비용/우위 NA. 원문 8종 및 OR-Tools 파일 일부 재확인. Alpha.1~3 동결 유지, 신규 버전 없음. P5 D2/D3 다음 우선. 누적 응답 9개, 3과제.
 
+- [P5 기존 평가 원문 재접근 점검](../benchmarks/pilot/P5-REFERENCE-ACCESS.md): R1/R3/R4 원문 또는 기관 초록 직접 조회, CDC 직접 접근 실패·검색 원문 확보, Twardella 기관 초록 대체 경로 확인. 기존 평가 기준·실험 입력 변경 없음. P5 답변 미확보, 누적 9개 유지.
+
 ## 미완료
 
 - Repo Scout/DevDex/DRB II는 부분 소스 감사 완료, 추가 실행·권리·평가 데이터/테스트 심층 검사 필요. 신규 Skills 5종 비교와 실제 평가 원본, hyperresearch·Weizhena·BrowseComp 및 개발 정보원 사각지대 탐색 남음.
