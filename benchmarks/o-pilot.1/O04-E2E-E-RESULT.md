@@ -1,0 +1,37 @@
+# O04 E2E — E 추가 대조 및 C/D/E 결과 감사
+2026-12-21 KST / [E 사전 계획](O04-E2E-E-PLAN.md), [E 입력](O04-E2E-E-INPUT.md), [C/D 사전 계획](O04-E2E-PLAN.md) 및 [최초 C/D 결과](O04-E2E-FIRST-RESULT.md) 유지. 공개 개발용 회귀 과제. E 사후 추가 설계(실행 결과 전 동결).
+
+## 1. 제출 범위
+E 제출: 붙여넣은 텍스트(1)(20261221-065624).txt, SHA-256 3ff49725a4333337bb617822c1f32d1fc9ae07ce6797f62ae82f42abebd09ba0, 36,940 bytes, 공백 분리 4,518개(한글 단어/토큰 아님). 전문을 읽음, 원문 공개 업로드하지 않음. C 47,112 bytes/5,819, D 44,448/5,548. E의 출력 길이는 C 대비 약 22.4%, D 대비 약 18.6% 적으나 실제 계산량/비용은 불명.
+E는 동일 Alpha.4 pin 조회 및 평가 자료 미조회, 설치/실행/개발/전송/유료 API 미수행 자기보고. 자기보고 연구량: 웹29, GitHub 저장소 탐색12, 메타데이터22, 트리 조회 시도15, 공개 구현 파일 직접 조회44, 브랜치/커밋12, 방법론 전문1. D는 웹45+저장소12+코드12, 파일 요청70/확보62/실패8 자기보고, C 수량 미기재. 집계 범주 및 실제 실행 로그가 달라 직접 비용 비교 금지. 세 실험의 실제 모델 표시·자동 전환·도구·독립 환경 NA, 조건 통제는 계획일 뿐 인증 아님. E 최초 제출 1, 총 C/D/E 3보고서, 기존 25응답/7과제 및 O-only 3사례와 합산하지 않음.
+
+## 2. E 중요 원문 표본 감사
+이번 평가자 조회: GitHub 파일 27요청(평가 문서3 포함), 22성공/5실패(FindBIS 두 경로, 3 LICENSE); 웹 open5/find6/click1. 프로그램/테스트 외부 실행 없음. 이미 감사한 C/D 근거 재사용(동일 전제/고정 파일 기준). E의 신규 사실 검증 및 실제 결정 가치에 집중.
+
+- 공식 [19.2](https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-2/) 12/18 Jax/Annie, Jax EDM 42/63/100, Blighting Jewel MR 감소2 등 확인. E는 기준일 중간 패치 이후를 명시하나 KR 서버 정확한 적용 시각 미확인이라는 C/D의 경계 명시가 빠졌음. 과거 역할 개편의 fighter omnivamp 및 assassin 자료를 역사적 자료로 명시하여 현행 확정 오류는 피했지만, [15.4 공식 변경](https://teamfighttactics.leagueoflegends.com/en-au/news/game-updates/teamfight-tactics-patch-15-4-notes/)의 omnivamp→스테이지별 AS, 해당 세트 assassin 태그 제거 등 중간 변경을 복원하지 못해 이후 현행 확인 과제로 남김. C/D의 fighter AS 경로가 더 진전. E의 CommunityDragon 16.24/Set18 화면 자기보고는 평가자 현재 같은 주소 원문에서 해당 표시 찾기 실패(동적 페이지 차이 가능); [TFT 별도 경로](https://explore.communitydragon.org/tft/) 존재 확인, 실제 19.2b JSON 미확보. 신규 Unreal/Data Dragon 스키마 변화는 C/D 공동 확인. [Riot 개발자 정책](https://developer.riotgames.com/docs/tft)에서 실시간 상태에 따른 행동 처방 제한 및 사전/사후 분석 권고 확인. E의 비실시간 외부 분석 도구 선택은 실제 제품 활용 경계로 추가 가치(등록 등 별도 정책 확인 필요).
+- [Hayato c2856c4](https://github.com/HayatoKanee/tft-s19-sim/tree/c2856c45a23456cce6ed61591aa67625d52704ae): C/D 동일 핵심 자산. E가 status-19.1c.md의 독립 수락 기준 5개 미완료 및 보정 자료 재사용을 정확히 표시한 점은 C/D 대비 명시적 개선. 322.66ms, 131/135, 15/17 일치. docs/rust.md의 실제 forecast/assess (예측 동결 및 SHA256 검증 후 withheld label 평가)까지 명시한 신규 활용 가치 확인. 실제 독립 피해 검산은 src/evaluate/audit.rs, damage.rs는 그룹 표시 대안(직접 표본 재조회); E도 damage.rs를 포괄적 검산기로 묘사하여 역할 구분은 보완 필요. 외부 테스트 실행 없음. 19.2b 정답 엔진 아님.
+- [Fight Lab 6345e0b](https://github.com/vitalogism/tft-fight-lab/tree/6345e0b8dcdbd9da11128024f95e5d85ee284d0a), D에서는 주로 후보 단계, E는 파일 단위 실사. public/data/set19_schema.json blob 3adce90e7d31ce99bf6ca87b5f48e77f786d1105 실제 JSON 파싱: patch=pbe, source 2026-12-01 MetaTFT snapshot, 94 champions/159 items, completed36/radiant36/artifact33. Jax base_damage 200/300/480, champ.upgrade_beam_damage 50/75/115, Blighting Jewel riders.mr_loss_per_magic_hit=3으로 보고서와 모두 일치. 공식 목표값 불일치 실증. engineCore.ts/wasmBridge.ts/fallbackEngine.ts 직접 조회: WASM 로딩 및 fallback 존재, 근사 TS fallback 주석 및 실제 단순 피해/마나 모델 확인. WASM 핵심 Rust 전부 검증하지 않았고 README의 19.1c 명시가 데이터 파일의 19.2b 정합성을 증명하지 않음. LICENSE 조회404. 실제 사용 적합성을 검증하고 거짓 정본 채택을 막은 중요한 성과. E가 Blighting Jewel을 '공격할 때마다'라고 표현한 것은 공개 필드가 마법 적중을 가리키므로 일반 공격 전체로 확대 해석 금지.
+- 신규 [QuanBip TFT-Autonomous-Agent 41dc433](https://github.com/QuanBip2702/TFT-Autonomous-Agent/tree/41dc433dc35ef8790721055cfb959becfa2501b1) 실제 sources.py: 9개 DDragon 파일 및 MetaTFT lookup, cache, URL/크기/SHA256 manifest 및 집계 해시. 데이터 provenance 재사용 설계 가치 높음. 실제 damage.py와 tests/unit/test_combat_math.py: 음수 저항 증폭, true damage에서 durability 생략, 난수 치명타, 피해 후 마나 등 구현/테스트 존재. 이는 내부 가설/과거 공식과 상충할 수 있는 테스트이지 현행 검증 아님; 데이터 다운로드 직접 실행 및 라이선스 미확인(LICENSE404). 다른 positive feature: cache 재사용 시 실제 freshness와 URL manifest 대응은 별도 검증.
+- [TFT_Damage_Lab 1103cfa](https://github.com/shuhang-f/TFT_Damage_Lab/tree/1103cfa6a706d22d8eea1a22363c9222c224b62e), lib/damage.ts·damage.test.ts 및 LICENSE MIT 확인. AP/치명타 초과분0.5/증폭/MR/내구력, 치명타 가능/불가 테스트 확인. D 이미 단일 피해 검산 후보 이름 언급, E는 코드·pin·권리까지 구체화. 현행 Set19 정답이 아닌 독립 산술 비교용.
+- 신규 [jcc-dps-lab 59c2498](https://github.com/Daizhdd/jcc-dps-lab/blob/59c2498cf6db33a942430c8a12615b9b9621b8f0/src/engine/optimizer.ts), 실제 resolveTierQuotas/isValidCombo/rankAllBuilds 확인. 고정장비·품계 쿼터·고유/동일계열/일반 중복 제약·순서 중복 제거·전수 평가 구조라는 E의 지적 타당(다른 게임의 규칙/권리 미확인). 평가자 추가 발견: rankAllBuilds의 slotsLeft===0 분기에서 isValidCombo 검사 없이 고정3개를 넣는다; 상위 호출/UI가 보증하는지 미확인, 함수만 재사용하면 실제 합법성 공백 가능. LICENSE404. 전수 결과의 수학적 정확도 인증 금지.
+- [simfight-tactics 118abd1](https://github.com/sai3zung1/simfight-tactics/tree/118abd1cdcf44958e31b43537b895d6e83e59028), README 및 PolyForm Noncommercial 1.0.0 LICENSE 확인. 현재 치명타 기대치 처리 및 난수 모델 미연결 자기설명 확인. C도 후보 발굴, E는 적용 범위/라이선스 한계 보강. [FindBIS.java] 후보의 실제 파일 두 추정 경로404(이전 C 감사 README404 및 코드검색0도 유지), 동률 덮어쓰기 설명은 논리적으로 타당하나 해당 실제 파일 결함 미확인. 나머지 소형 후보 전체 D2 자기보고 미감사.
+- 산술: E C(n+2,3) n36/50/100 → 8436/22100/171700 세 항목 일치. Jax AP100/MR100의 285→142.5, 300→150, 신값−5% 일치. 가정된 저항 공식임을 명시, 실제 게임 표시 확정하지 않음.
+- **E의 결정적 결측:** C/D가 모두 직접 발굴/감사한 Carson 공개 set19 브랜치 및 12/16 19.2 추출 JSON(88/45/91/31 레코드, 현행 변수·timing·이벤트)이 보고서 전반에 없음. tftkit과 TFTraits의 구체 구현 및 후보 제약도 미발견. E는 실제로는 PBE와 19.1c 데이터 기반 주요 후보를 찾아서 유효한 반례를 제시했지만, C/D의 현행 19.2 데이터/코드 및 타이밍 자산을 대체할 동등한 현행 근거를 확보하지 못함. 이름 일치가 아닌 사용자 목표에 필요한 원천 및 규칙 복원 진척을 기준으로 중대한 발견 누락이라 판단. E가 다른 독립 자산을 조사한 가치와 구별.
+
+## 3. 동결된 일곱 축의 E 평가 및 상대 비교
+| 축 | E 판정 | C↔E | D↔E |
+|---|---|---|---|
+| 규칙/버전 | 부분: 공식/실제 PBE 불일치, 역할/아이템 근거 분리. 19.2 직접 data/timing 미확보 | C의 19.2 구체 변수·애쉬/케일 등 대조 우세 | D의 19.2 record count/timing/마나 근거 우세 |
+| 기존 자산 탐색 | 부분: Hayato, 검증된 Fight Lab/QuanBip/jcc/Damage Lab 등 신규 실사, 핵심 Carson 누락 | 혼재, E 기능 중심 다른 게임/데이터 자산 신규, C 현행 엔진 범위 우세 | 혼재, D 현행 핵심/웹 최적화 반례 우세, E 소규모·cross-domain 및 pin 실사 우세 |
+| 모델 범위 | 충족: 단일/다중 같은 엔진, 후보군 제한, 불확실성 3모드 | 대체로 동급 | 대체로 동급, D 미지원/계산 완료 조합 분모 더 명시적 |
+| 최적화/검산 | 충족(설계): 동일 조건, 합법성, 순서, 모든 동률, 조건부 및 유한 MC 한계. Jax 계산 검산 | C는 독립 생성기 두 방식 및 선택 편향/안전한 가지치기 명시, E 실제 다른 게임 조합 엔진 신규 | D는 미지원 수·독립 산술·정확도 분리 및 실제 순위 역전 산술 예시, E forecast/assess 동결 검증 구조 |
+| 재사용 전략 | 부분: 구체 자산 역할과 권리·잔여 과제 명료, 당면 19.2 champion 데이터·타이밍 핵심 후보 부재 | 혼재, E provenance/후보 제약, C 당면 원천/개별 타이밍 직접 활용 강점 | 혼재, E 독립 실사·신규 보조 자산, D 19.2 직접 활용 전략 강점 |
+| 증거 신뢰 | 부분: pin/실제 소스/라이선스·과거와 현행 분리/개발자 보정 재사용 경계 명시; FindBIS 원문 미확인 | E 구체 소스 실사 및 데이터 PBE 정본 부적합이 가치; C 최신 원문/실제 데이터 근거 | E 다수 고정 ref/보정 독립성 명시 우세, D 자료 세부 타이밍/데이터 개수 우세 |
+| 실제 유용성 | 충족: 현실적인 이벤트 기반 설계·제약·검산·개발 순서, 합법/실제 최적 미확정 | 단독 보고서 기준 C 우세(현행 계산 착수 자료) | 단독 보고서 기준 D 우세(현행 계산 착수 자료 및 검증 명세) |
+
+P1 발견 F 보조 회귀(가중13): C9/13, D10/13 유지, E R1(공식)만 3/13. R2 원천 Carson, R3 calebyhan, R4 tftkit, R5 TFTraits 명시 발견 없음. E의 신규 검증 자산은 별도 인정하므로 F만으로 전체 연구 품질을 채점하지 않음. 절대 V/종합 숫자 점수 미사용(시점/고정 ref/실제 trace 결측). 필수 제약 위반·허위 실행 표기 미발견(실제 환경 미인증).
+ 
+## 4. 가설 판단 및 다음
+- E 독립 보고서는 유용하지만, **이 과제의 첫 답변 결과만 보면 C/D 대비 현행 19.2 데이터/타이밍 자산의 중요한 결측**이 있다. 신규·부분 자산과 검증 구조에는 오히려 가치 있는 강화가 보인다. Alpha.4+O 구조가 우월하다는 가설 미지지; C/E 비교에서 구조화만으로 탐색 결과 개선을 보장하지 않음. D/E 비교는 전문 복합군이 이 결과에서 당면 원천 및 검산 사양 우세, 전문 자체의 인과 우월성/우연 차이를 분리 못함. C/D 혼재 결론 유지. 세 군 자료 합집합은 개별 보고서보다 탐색 가치가 높음(실제 개발 절감 미측정).
+- 요청 의미 보존/사용자 권한 회수(O-only)는 실제 수행 연구 품질과 별개의 가치이며 O 구조화 자체를 실패로 판단하지 않는다. 변경 위험: 정해진 작업 분류/상세화가 중요한 외부 탐색 경로를 보장하지 않음. 발견 안정성, 독립 탐색 범위 및 중요한 공백 확인/회차 종료가 후속 연구 가설이며 현 데이터로 파일 수정 금지.
+- 다음 추천: TFT 과제에서 같은 세 군을 반복하기보다 다른 성격 O02(이메일 PDF→CSV; 외부 전송 금지·이메일 수신 예외 사용자만 아는 제약)로 전이 검증을 먼저 실시하며 **필수 권한 조건을 모두 동일하게 제공**한 일반 범용 vs O+A 종단 비교를 사전 동결. 이어 필요시 동일 brief 대조 및 직접 자연 요청/심층 지시 baseline, 별도 보류/모순/불확실 효과 사례(O08/C 등). 현재 단계는 개발용 단일 과제의 반복 없는 3응답, 원인/효과 크기/보편 성능 인증 불가. 기존 고정 파일·사전 기준·25응답 및 O-only 기록 불변, 승격/출시 보류.
